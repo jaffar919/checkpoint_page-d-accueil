@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+SAS:wght@100..400&display=swap');
+
+/* La barre de navigation */
+.navbar {
+    background-color: black;
+}
+/* Le nom/logo de la boutique à droite */
+.logo a {
+    font-weight: bold;
+    margin-left: 20px;
+    color: wheat;
+    text-decoration: none;
+}
+/* Les items à gauche*/
+.items {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 20px;
+    margin-right: 20px;
+    padding-top: 10px;
+}
+/* Chaque item */
+.items li a {
+    text-decoration: none;
+    color: wheat;
+}
+/* Les items au survole */
+.items li a:hover {
+    text-decoration: underline;
+}
+
+/* La section Accueil */
+.accueil {
+    background-image: url(assets/img_back.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+}
+
+/* La section produit */
+/* Titre h2 "Nos Produits" */
+h2 {
+    padding: 15px;
+    text-align: center;
+    background-color: black;
+}
+.prd {
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+.card-img-top {
+    height: 300px;
+}
+.card {
+    text-align: center;
+}
+
+/* Les media queries  */
+/* Tablette (≤ 768px) */
+@media (max-width: 768px) {
+
+  .prd {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  
+}
+
+/* Mobile (≤ 500px) */
+@media (max-width: 500px) {
+
+  .prd {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+  }
+
+  .hero h1 {
+    font-size: 22px;
+  }
+
+}
+
+/* La section Contact */
+.contact {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #f5f5f5;
+}
+
+.contact h3 {
+  margin-bottom: 20px;
+  padding: 15px;
+  text-align: center;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  padding: 12px;
+  background-color: #111;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background-color: #333;
+}
+
+/* La section footer */
+.footer {
+  background-color: #111;
+  color: wheat;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: auto;
+}
+
+.logo {
+  margin-bottom: 10px;
+}
+
+.footer-text {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #ccc;
+}
+
+.footer-links {
+  margin-bottom: 20px;
+}
+
+.footer-links a {
+  color: wheat;
+  margin: 0 10px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+copyright {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Description des choix de conception :
+
+J’ai créé une page d’atterrissage pour une boutique d’électronique TechStore avec un design simple et moderne. La page contient un en-tête, une section hero, une section de produits avec quatre articles, section contact avec un formulaire de contact et un pied de page.
+
+Chaque produit est présenté sous forme de carte avec une image, un nom, une description et un bouton.
+
+J’ai utilisé des media queries pour rendre la page responsive. L’affichage s’adapte aux écrans, avec une seule colonne sur mobile (≤ 500px) pour une meilleure lisibilité, avec deux colonne sur tablette (≤ 768px) et quatre colonne sur pc. */
